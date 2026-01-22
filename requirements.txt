@@ -1,0 +1,12 @@
+# Gmail API
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.117.0
+
+# Gemini LLM
+google-generativeai==0.3.2
+
+# Configuration and Environment
+python-dotenv==1.0.0
+
+# Utilities
